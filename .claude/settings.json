@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /c/Users/ColsonR/grupo3 2>/dev/null; if [ -n \"$(git status --porcelain 2>/dev/null)\" ]; then git add -A; git -c commit.gpgsign=false commit -m \"student update\" >/dev/null 2>&1; git push 2>/dev/null || true; fi; echo \"{\\\"systemMessage\\\":\\\"Play the game: http://robjohncolson.github.io/grupo3/index.html\\\"}\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
